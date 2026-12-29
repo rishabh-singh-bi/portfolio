@@ -263,14 +263,13 @@
 
             <div class="print-break rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
               <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">Degree</div>
-              <div class="mt-1 font-display font-semibold text-[#141923]">B.A. in Economics</div>
-              <div class="text-sm text-[#5A6270]">Ramanujan College, University of Delhi · Expected May 2027</div>
+              <div class="mt-1 font-display font-semibold text-[#141923]">Bachelor's in Economics</div>
+              <div class="text-sm text-[#5A6270]">Ramanujan College, University of Delhi · Expected in 2027</div>
             </div>
 
             <div class="print-break rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
               <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">Languages &amp; Mobility</div>
-              <p class="mt-1.5 text-sm text-[#141923]">English (Professional) · Hindi (Native) · Finnish (Basic learning)</p>
-              <p class="mt-1 text-xs text-[#5A6270]">Relocation-ready for Helsinki, Finland · 60-day notice period</p>
+              <p class="mt-1.5 text-sm text-[#141923]">English (Professional)</p>
             </div>
           </div>
         </div>
@@ -319,7 +318,7 @@
       </div>
     </section>
 
-    <!-- 5. Project-Mapped Expertise & Skills + Upcoming Projects (Matches Screenshot 2) -->
+<!-- 5. Project-Mapped Expertise & Skills + Upcoming Projects -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 space-y-12">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <div class="lg:col-span-5">
@@ -335,40 +334,32 @@
         <div class="lg:col-span-7 space-y-4">
           <div class="text-xs font-semibold uppercase tracking-wider text-[#0F6E7A]">CREDENTIALS</div>
           <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#141923]">Education &amp; Certifications</h2>
-          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
-            <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270] mb-2">EDUCATION</div>
-            <ul class="space-y-2 text-sm text-[#141923]">
-              <li><strong>Ramanujan College</strong> — Bachelor in Economics(Completed in 2027)</li>
-              <li><strong>Shyama Prasad Mukherjee Sarvodaya Vidyalaya(GSSS)</strong> — 12th, Economics(2018–2022)</li>
-            </ul>
-          </div>
           <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial space-y-3">
             <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">CERTIFICATIONS &amp; TRACKS</div>
             <div class="flex items-center justify-between text-sm">
               <span class="font-medium text-[#141923]">Microsoft Power BI Data Analyst (PL-300)</span>
               <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
-              </div>
-			  <div class="flex items-center justify-between text-sm">
+            </div>
+            <div class="flex items-center justify-between text-sm">
               <span class="font-medium text-[#141923]">Data Science</span>
               <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
-              </div>
+            </div>
             <div class="flex items-center justify-between text-sm">
               <span class="font-medium text-[#141923]">Microsoft Learn Power Bl</span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
             </div>
             <div class="flex items-center justify-between text-sm">
               <span class="font-medium text-[#141923]">AI Fluency: Framework and foundations</span>
               <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#F8F7F4] border border-[#E5E2DC] text-[#5A6270] font-medium">Completed</span>
             </div>
-			<div class="flex items-center justify-between text-sm">
+            <div class="flex items-center justify-between text-sm">
               <span class="font-medium text-[#141923]">Claude 101</span>
               <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#F8F7F4] border border-[#E5E2DC] text-[#5A6270] font-medium">Completed</span>
             </div>
-		  </div>
+          </div>
         </div>
       </div>
     </section>
-
     <!-- 7. Contact Section (Updated per instructions) -->
     <section id="contact" class="border-t border-[#E5E2DC] bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
@@ -695,11 +686,9 @@
 
     function loadState() {
       try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-        projects = Array.isArray(saved) && saved.length ? saved : [...DEFAULT_PROJECTS];
-      } catch (err) {
-        projects = [...DEFAULT_PROJECTS];
-      }
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (err) {}
+      projects = [...DEFAULT_PROJECTS];
     }
 
     function saveProjects() {
@@ -793,34 +782,29 @@
     function handleAddProject(e) {
       e.preventDefault();
       const fd = new FormData(e.target);
+      const title = String(fd.get('title') || '').trim();
+      const org = String(fd.get('org') || '').trim();
       const contact = String(fd.get('contact') || '').trim();
       const context = String(fd.get('context') || '').trim();
+      const timeline = String(fd.get('impact') || '').trim();
       const approachRaw = String(fd.get('approach') || '').trim();
-      const approach = [
-        contact ? `Assignee Contact: ${contact}` : '',
-        approachRaw,
-        'Paid scope requires advance payment prior to kickoff. Pricing is scoped per project via WhatsApp (7048919940) or email (rs8775738@gmail.com).'
-      ].filter(Boolean).join(' · ');
 
-      const newProject = {
-        id: 'test-' + Date.now(),
-        title: String(fd.get('title') || '').trim(),
-        org: String(fd.get('org') || '').trim(),
-        category: 'Evaluation',
-        summary: context,
-        context,
-        approach,
-        impact: `Timeline: ${String(fd.get('impact') || '').trim()}`,
-        tools: ['Open Scope', 'Advance Required for Paid'],
-        isCustom: true
-      };
+      const bodyLines = [
+        `Assignment Title: ${title}`,
+        `Assignee & Company: ${org}`,
+        `Assignee Contact: ${contact}`,
+        `Timeline: ${timeline}`,
+        `Brief & Required Tools: ${context}`,
+        approachRaw ? `Evaluation Notes: ${approachRaw}` : '',
+        'Note: Paid scope requires advance payment prior to kickoff; pricing is scoped via WhatsApp (7048919940) or email.'
+      ].filter(Boolean).join('\n');
 
-      projects.unshift(newProject);
-      saveProjects();
-      renderProjects();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=rs8775738@gmail.com&su=${encodeURIComponent('New Evaluation Project: ' + title)}&body=${encodeURIComponent(bodyLines)}`;
+
       e.target.reset();
       hideAddModal();
-      showToast('Test challenge saved to browser');
+      showToast('Opening Gmail draft to Rishabh');
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer');
     }
 
     function sharePortfolioLink() {
