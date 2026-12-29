@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishabh Singh Chauhan — Commercial Operations & Analytics</title>
+  <meta name="description" content="Recruiter-ready portfolio of Rishabh Singh Chauhan: BI dashboards (Apache Superset, Power BI), AI-assisted workflows, commercial operations, and pipeline analytics." />
+
+  <!-- Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            alabaster: '#F8F7F4',
+            paper: '#FFFFFF',
+            ink: '#141923',
+            muted: '#5A6270',
+            nordic: '#0F6E7A',
+            nordicDark: '#0A4F58',
+            line: '#E5E2DC',
+          },
+          boxShadow: {
+            editorial: '0 1px 2px rgba(20, 25, 35, 0.04), 0 8px 24px rgba(20, 25, 35, 0.04)',
+            drawer: '0 24px 60px rgba(20, 25, 35, 0.16)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F7F4;
+      color: #141923;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+    .editorial-grid {
+      background-image: radial-gradient(#D5D0C6 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; color: #141923 !important; }
+      .print-break { break-inside: avoid; }
+      .shadow-editorial { box-shadow: none !important; }
+      section { padding-top: 1.25rem !important; padding-bottom: 1.25rem !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#0F6E7A]/15 selection:text-[#0F6E7A]">
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"
+       class="no-print fixed bottom-5 right-5 z-50 translate-y-16 opacity-0 pointer-events-none transition-all duration-300 rounded-xl bg-[#141923] text-white px-4 py-3 text-sm font-medium shadow-lg flex items-center gap-2.5">
+    <span class="w-2 h-2 rounded-full bg-[#38BDF8]"></span>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <!-- 1. Sticky Top Header -->
+  <header class="no-print sticky top-0 z-40 backdrop-blur-md bg-[#F8F7F4]/90 border-b border-[#E5E2DC]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3 shrink-0 group">
+        <span class="w-9 h-9 rounded-lg bg-[#0F6E7A] text-white font-display font-bold text-sm flex items-center justify-center tracking-tight group-hover:bg-[#0A4F58] transition-colors">
+          RSC
+        </span>
+        <div class="hidden sm:block leading-tight">
+          <div class="font-display font-semibold text-sm text-[#141923]">Rishabh S. Chauhan</div>
+          <div class="text-[11px] text-[#5A6270]">Commercial Ops &amp; BI</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm text-[#5A6270]">
+        <a href="#projects" class="hover:text-[#141923] transition-colors">Projects</a>
+        <a href="#experience" class="hover:text-[#141923] transition-colors">Experience</a>
+        <a href="#expertise" class="hover:text-[#141923] transition-colors">Expertise</a>
+        <a href="#contact" class="hover:text-[#141923] transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <a id="header-linkedin" href="https://www.linkedin.com/in/rishabh-singh-chauhan-eu/" target="_blank" rel="noopener noreferrer"
+           class="p-2 rounded-lg border border-[#E5E2DC] bg-white text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+           title="Open LinkedIn Profile" aria-label="LinkedIn">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+        </a>
+        <a id="header-x" href="https://x.com/RishabhSin27192" target="_blank" rel="noopener noreferrer"
+           class="p-2 rounded-lg border border-[#E5E2DC] bg-white text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+           title="Open X Profile" aria-label="X">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="mailto:rs8775738@gmail.com"
+           class="p-2 rounded-lg border border-[#E5E2DC] bg-white text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+           title="Reply via Email" aria-label="Reply via Email">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </a>
+        <button type="button" onclick="sharePortfolioLink()"
+                class="px-3 py-2 rounded-lg border border-[#E5E2DC] bg-white text-xs font-medium text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors">
+          Share / Copy Link
+        </button>
+        <a href="CV.pdf" target="_blank" rel="noopener noreferrer"
+                class="px-3 py-2 rounded-lg bg-[#0F6E7A] text-white text-xs font-medium hover:bg-[#0A4F58] transition-colors">
+          CV-PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section (Compact, no eyebrow pill) -->
+    <section class="relative overflow-hidden border-b border-[#E5E2DC]">
+      <div class="editorial-grid absolute inset-0 opacity-45 pointer-events-none"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+        <div class="max-w-3xl">
+          <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight text-[#141923] leading-[1.08]">
+            Rishabh Singh Chauhan
+          </h1>
+
+          <p class="mt-2.5 font-display text-lg sm:text-xl font-medium text-[#0F6E7A]">
+            Commercial Operations &amp; Analytics | BI Dashboards &amp; AI-Assisted Workflows
+          </p>
+
+          <p class="mt-3 text-sm sm:text-base text-[#5A6270] leading-relaxed">
+            I'm an Operations Associate with hands-on experience in commercial operations, business reporting, financial data verification, and process improvement. I enjoy taking ownership, bringing structure to complex workflows, and turning data into meaningful business insights. My experience spans cross-functional collaboration, performance monitoring, dashboard development, and AI-assisted process optimisation.
+          </p>
+
+          <div class="no-print mt-5 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="px-5 py-2.5 rounded-xl bg-[#141923] text-white text-sm font-medium hover:bg-[#0F6E7A] transition-colors">
+              Explore Case Studies
+            </a>
+            <a href="#contact" class="px-5 py-2.5 rounded-xl border border-[#E5E2DC] bg-white text-[#141923] text-sm font-medium hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors">
+              Interviewer Contact &amp; Share
+            </a>
+          </div>
+        </div>
+
+        <!-- Four clickable work-and-outcome cards -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" aria-label="Work highlights">
+          <button type="button" onclick="openWorkCard('bi')" aria-haspopup="dialog"
+                  class="print-break text-left rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial hover:-translate-y-1 hover:shadow-lg hover:border-[#0F6E7A]/50 transition-all focus:outline-none focus:ring-2 focus:ring-[#0F6E7A]">
+            <div class="text-xs font-medium uppercase tracking-wider text-[#5A6270]">BUSINESS INTELLIGENCE</div>
+            <div class="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#141923]">7M</div>
+            <div class="mt-1 text-sm font-semibold text-[#141923]">Emails sent</div>
+            <div class="mt-2 text-xs text-[#5A6270] leading-relaxed">Analysed newsletter delivery, views, clicks and campaign engagement.</div>
+          </button>
+
+          <button type="button" onclick="openWorkCard('finance')" aria-haspopup="dialog"
+                  class="print-break text-left rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial hover:-translate-y-1 hover:shadow-lg hover:border-[#0F6E7A]/50 transition-all focus:outline-none focus:ring-2 focus:ring-[#0F6E7A]">
+            <div class="text-xs font-medium uppercase tracking-wider text-[#5A6270]">FINANCE OPERATIONS</div>
+            <div class="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#0F6E7A]">5</div>
+            <div class="mt-1 text-sm font-semibold text-[#141923]">Companies tracked</div>
+            <div class="mt-2 text-xs text-[#5A6270] leading-relaxed">Structured quarterly financial data for comparison and review.</div>
+          </button>
+
+          <button type="button" onclick="openWorkCard('automation')" aria-haspopup="dialog"
+                  class="print-break text-left rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial hover:-translate-y-1 hover:shadow-lg hover:border-[#0F6E7A]/50 transition-all focus:outline-none focus:ring-2 focus:ring-[#0F6E7A]">
+            <div class="text-xs font-medium uppercase tracking-wider text-[#5A6270]">WORKFLOW &amp; AI AUTOMATION</div>
+            <div class="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#141923]">2</div>
+            <div class="mt-1 text-sm font-semibold text-[#141923]">Workflows developed</div>
+            <div class="mt-2 text-xs text-[#5A6270] leading-relaxed">Built AI-assisted magazine publishing and article-tracking workflows.</div>
+          </button>
+
+          <button type="button" onclick="openWorkCard('publishing')" aria-haspopup="dialog"
+                  class="print-break text-left rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial hover:-translate-y-1 hover:shadow-lg hover:border-[#0F6E7A]/50 transition-all focus:outline-none focus:ring-2 focus:ring-[#0F6E7A]">
+            <div class="text-xs font-medium uppercase tracking-wider text-[#5A6270]">EDITORIAL &amp; PUBLISHING</div>
+            <div class="mt-2 font-display text-2xl sm:text-3xl font-bold text-[#141923]">2</div>
+            <div class="mt-1 text-sm font-semibold text-[#141923]">Publishing workstreams</div>
+            <div class="mt-2 text-xs text-[#5A6270] leading-relaxed">Handled quarterly-results updates and newsletter production operations.</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Projects Showcase (5 projects, custom filter mapping, no Export JSON) -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141923]">Projects &amp; Operational Systems</h2>
+          <p class="mt-1.5 text-sm text-[#5A6270] max-w-2xl">
+            Explore how I turn business requirements into structured workflows, reporting systems, and practical solutions.
+          </p>
+        </div>
+
+        <div class="no-print flex flex-wrap items-center gap-2">
+          <button type="button" onclick="openAddProjectModal()"
+                  class="px-4 py-2 rounded-xl bg-[#0F6E7A] text-white text-xs sm:text-sm font-medium hover:bg-[#0A4F58] transition-colors">
+            + Add Your Own Project
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="filter-bar" class="no-print flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Filter projects by category">
+        <button data-filter="All" onclick="setFilter('All')" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-[#141923] text-white transition-colors">All</button>
+        <button data-filter="BI" onclick="setFilter('BI')" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923] transition-colors">BI</button>
+        <button data-filter="Automated" onclick="setFilter('Automated')" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923] transition-colors">Automated</button>
+        <button data-filter="Critical" onclick="setFilter('Critical')" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923] transition-colors">Critical</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- 4. Experience & Education (no eyebrows, no Certifications & Tracks box) -->
+    <section id="experience" class="border-y border-[#E5E2DC] bg-white/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-7">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141923] mb-6">Experience</h2>
+
+            <div class="space-y-6 border-l-2 border-[#E5E2DC] pl-5 ml-1.5">
+              <article class="print-break relative">
+                <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-[#0F6E7A] ring-4 ring-[#F8F7F4]"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 class="font-display font-semibold text-base text-[#141923]">Operational Associate / MIS Analyst · Value Research</h3>
+                  <span class="text-xs font-medium text-[#0F6E7A]">May 2025 – Present · Noida</span>
+                </div>
+                <p class="mt-1.5 text-sm text-[#5A6270] leading-relaxed">
+                  Built Power BI and Apache Superset analytics (9,000+ users, 44 sources), cut manual reporting by ~5 hrs/week, lifted daily newsletter capacity by 80% (5 to 9 concurrent editions), and designed Claude Projects &amp; custom Skills publishing workflows.
+                </p>
+              </article>
+
+              <article class="print-break relative">
+                <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-[#141923] ring-4 ring-[#F8F7F4]"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 class="font-display font-semibold text-base text-[#141923]">Executive and Finance Associate · Mind Meadow</h3>
+                  <span class="text-xs font-medium text-[#5A6270]">Jan 2023 – Jan 2025</span>
+                </div>
+                <p class="mt-1.5 text-sm text-[#5A6270] leading-relaxed">
+                  Owned client acquisition pipelines from prospecting to close, maintained CRM accuracy and weekly management reporting, aligned sales/marketing/finance handoffs, and safeguarded compliance records.
+                </p>
+              </article>
+
+              <article class="print-break relative">
+                <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-[#141923] ring-4 ring-[#F8F7F4]"></span>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 class="font-display font-semibold text-base text-[#141923]">Invoice Checker · A.RKAY Pharma</h3>
+                  <span class="text-xs font-medium text-[#5A6270]">Jan 2021 – Jan 2023</span>
+                </div>
+                <p class="mt-1.5 text-sm text-[#5A6270] leading-relaxed">
+                  Verified invoices against supporting documentation, resolved discrepancies prior to month-end close, and maintained audit-ready financial records.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141923] mb-4">Education &amp; Badges</h2>
+            </div>
+
+            <div class="print-break rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">Degree</div>
+              <div class="mt-1 font-display font-semibold text-[#141923]">B.A. in Economics</div>
+              <div class="text-sm text-[#5A6270]">Ramanujan College, University of Delhi · Expected May 2027</div>
+            </div>
+
+            <div class="print-break rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">Languages &amp; Mobility</div>
+              <p class="mt-1.5 text-sm text-[#141923]">English (Professional) · Hindi (Native) · Finnish (Basic learning)</p>
+              <p class="mt-1 text-xs text-[#5A6270]">Relocation-ready for Helsinki, Finland · 60-day notice period</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Areas I Am Expert In -->
+    <section id="expertise" class="border-t border-[#E5E2DC] bg-white/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <div class="mb-8">
+          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#141923]">Areas I Am Expert In</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-bold text-[#0F6E7A]">01 · BI &amp; REPORTING ANALYTICS</div>
+            <h3 class="mt-2 font-display font-semibold text-[#141923]">Business Intelligence &amp; Reporting</h3>
+            <p class="mt-1.5 text-sm text-[#5A6270]">Target roles: Data, BI, Reporting, or Finance/Sales Data Analyst.</p>
+            <p class="mt-2 text-xs text-[#141923]"><strong>Why:</strong> Live Power BI &amp; Superset dashboards (9,000+ users, 44 sources), DAX/Power Query, PL-300 in progress. Targets: Nordea, Vaisala, Wolt (market benchmarks ~€5,030/mo overall; ~€5,374/mo private sector).</p>
+          </div>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-bold text-[#0F6E7A]">02 · COMMERCIAL &amp; SALES OPS</div>
+            <h3 class="mt-2 font-display font-semibold text-[#141923]">RevOps &amp; Partner Operations</h3>
+            <p class="mt-1.5 text-sm text-[#5A6270]">Target roles: Commercial Ops, Sales Ops, Partner Support Analyst.</p>
+            <p class="mt-2 text-xs text-[#141923]"><strong>Why:</strong> Pipeline &amp; revenue tracking (Mind Meadow) + KPI reporting (Value Research); English-friendly internal teams (Klarna, Wolt, Nordic B2B).</p>
+          </div>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-bold text-[#0F6E7A]">03 · WORKFLOW &amp; AI OPS</div>
+            <h3 class="mt-2 font-display font-semibold text-[#141923]">AI-Assisted Operations</h3>
+            <p class="mt-1.5 text-sm text-[#5A6270]">Target roles: Business Process Analyst, Operations Specialist, AI Ops Coordinator.</p>
+            <p class="mt-2 text-xs text-[#141923]"><strong>Why:</strong> Claude Skills automation &amp; Sheets-to-HTML batching; lifted publishing capacity +80% (5 → 9 editions).</p>
+          </div>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-bold text-[#0F6E7A]">04 · FINANCE &amp; DATA QUALITY</div>
+            <h3 class="mt-2 font-display font-semibold text-[#141923]">Financial Ops &amp; FP&amp;A Support</h3>
+            <p class="mt-1.5 text-sm text-[#5A6270]">Target roles: Junior Financial Analyst, Ops Function Analyst, Finance BP Support.</p>
+            <p class="mt-2 text-xs text-[#141923]"><strong>Why:</strong> Invoice reconciliation &amp; close checks (A.RKAY Pharma) + quarterly earnings verification (Value Research) for Nordea, Euroclear, S-Pankki.</p>
+          </div>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-bold text-[#0F6E7A]">05 · GROWTH &amp; ATTRIBUTION</div>
+            <h3 class="mt-2 font-display font-semibold text-[#141923]">Digital &amp; Marketing Analytics</h3>
+            <p class="mt-1.5 text-sm text-[#5A6270]">Target roles: Marketing Performance or Digital Growth Analyst.</p>
+            <p class="mt-2 text-xs text-[#141923]"><strong>Why:</strong> Funnel, channel attribution, and 44-source tracking paired with Economics training.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Project-Mapped Expertise & Skills + Upcoming Projects (Matches Screenshot 2) -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 space-y-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[#0F6E7A]">ROADMAP</div>
+          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#141923] mb-4">Upcoming Projects</h2>
+          <ul class="list-disc pl-5 space-y-2.5 text-sm text-[#141923] cursor-default">
+            <li>Automated exception digest flagging missing metadata and broken source links prior to weekly reviews</li>
+            <li>Expanded Power BI DAX semantic models for cross-channel retention and subscriber cohort tracking</li>
+            <li>SQL query library and automated reconciliation checks aligned with PL-300 and DP-900 study milestones</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <div class="text-xs font-semibold uppercase tracking-wider text-[#0F6E7A]">CREDENTIALS</div>
+          <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#141923]">Education &amp; Certifications</h2>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270] mb-2">EDUCATION</div>
+            <ul class="space-y-2 text-sm text-[#141923]">
+              <li><strong>Ramanujan College</strong> — Bachelor in Economics(Completed in 2027)</li>
+              <li><strong>Shyama Prasad Mukherjee Sarvodaya Vidyalaya(GSSS)</strong> — 12th, Economics(2018–2022)</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl bg-white border border-[#E5E2DC] p-5 shadow-editorial space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[#5A6270]">CERTIFICATIONS &amp; TRACKS</div>
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-[#141923]">Microsoft Power BI Data Analyst (PL-300)</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
+              </div>
+			  <div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-[#141923]">Data Science</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
+              </div>
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-[#141923]">Microsoft Learn Power Bl</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#0F6E7A]/10 text-[#0F6E7A] font-medium">In progress</span>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-[#141923]">AI Fluency: Framework and foundations</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#F8F7F4] border border-[#E5E2DC] text-[#5A6270] font-medium">Completed</span>
+            </div>
+			<div class="flex items-center justify-between text-sm">
+              <span class="font-medium text-[#141923]">Claude 101</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs bg-[#F8F7F4] border border-[#E5E2DC] text-[#5A6270] font-medium">Completed</span>
+            </div>
+		  </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section (Updated per instructions) -->
+    <section id="contact" class="border-t border-[#E5E2DC] bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Contact Icons -->
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141923]">Contact</h2>
+              <p class="mt-1.5 text-sm text-[#5A6270]">
+                Reach out directly.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="mailto:rs8775738@gmail.com"
+                 class="inline-flex items-center gap-2.5 px-4 py-3 rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] text-sm font-medium text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+                 title="Reply via Email" aria-label="Reply via Email">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>Email</span>
+              </a>
+
+              <a href="https://x.com/RishabhSin27192" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2.5 px-4 py-3 rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] text-sm font-medium text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+                 title="Open X Profile" aria-label="X ID">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span></span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/rishabh-singh-chauhan-eu/" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2.5 px-4 py-3 rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] text-sm font-medium text-[#141923] hover:border-[#0F6E7A] hover:text-[#0F6E7A] transition-colors"
+                 title="Open LinkedIn Profile" aria-label="LinkedIn ID">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Card + QR Preview in LinkedIn / X Link Card Preview slot -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl border border-[#E5E2DC] bg-[#F8F7F4] overflow-hidden shadow-editorial">
+              <div class="px-4 py-2.5 border-b border-[#E5E2DC] bg-white flex items-center justify-between">
+                <span class="text-xs font-semibold text-[#5A6270]">LinkedIn Link Card</span>
+              </div>
+              <div class="p-5 flex flex-col sm:flex-row items-center gap-5">
+                <div class="flex-1 w-full min-w-0">
+                  <img src="data:image/webp;base64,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"
+                       alt="Rishabh Singh Chauhan LinkedIn profile card"
+                       class="block w-full h-auto rounded-xl"
+                       loading="lazy" />
+                </div>
+
+                <div class="shrink-0 rounded-xl border border-[#E5E2DC] bg-white p-2.5 flex flex-col items-center">
+                  <img src="data:image/webp;base64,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"
+                       alt="Scan to open Rishabh Singh Chauhan's LinkedIn profile"
+                       class="w-28 h-28 object-contain"
+                       loading="lazy" />
+                  <span class="mt-1 text-[10px] text-[#5A6270]">LinkedIn</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#E5E2DC] bg-[#F8F7F4] py-6 text-center text-xs text-[#5A6270]">
+    Rishabh Singh Chauhan · Portfolio · New Delhi, India  
+  </footer>
+  <!-- Work highlight details modal (text-only; no images or screenshots) -->
+  <div id="work-card-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-[#141923]/50 backdrop-blur-xs p-4"
+       role="dialog" aria-modal="true" aria-labelledby="work-card-title" onclick="closeWorkCard(event)">
+    <div class="bg-white border border-[#E5E2DC] rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 shadow-drawer"
+         onclick="event.stopPropagation()">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="work-card-category" class="inline-block px-2.5 py-1 rounded-full text-xs font-medium bg-[#0F6E7A]/10 text-[#0F6E7A]"></span>
+          <h3 id="work-card-title" class="mt-2 font-display text-2xl font-bold text-[#141923]"></h3>
+          <p id="work-card-subtitle" class="mt-1 text-sm text-[#5A6270]"></p>
+        </div>
+        <button type="button" onclick="hideWorkCard()" aria-label="Close details"
+                class="p-2 rounded-lg border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923]">✕</button>
+      </div>
+      <div class="mt-6 space-y-5 text-sm">
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270]">What I did</h4>
+          <p id="work-card-did" class="mt-1.5 text-[#141923]/90 leading-relaxed"></p>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270]">What changed after my contribution</h4>
+          <p id="work-card-change" class="mt-1.5 text-[#141923]/90 leading-relaxed"></p>
+        </div>
+        <div class="rounded-xl bg-[#F8F7F4] border border-[#E5E2DC] p-4">
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#0F6E7A]">Evidence / scope</h4>
+          <p id="work-card-evidence" class="mt-1 text-[#141923] leading-relaxed"></p>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270] mb-2">Tools &amp; workflow</h4>
+          <div id="work-card-tools" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case Study Modal -->
+  <div id="case-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-[#141923]/50 backdrop-blur-xs p-4" onclick="closeCaseModal(event)">
+    <div class="bg-white border border-[#E5E2DC] rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 shadow-drawer" onclick="event.stopPropagation()">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="inline-block px-2.5 py-1 rounded-full text-xs font-medium bg-[#0F6E7A]/10 text-[#0F6E7A]"></span>
+          <h3 id="modal-title" class="mt-2 font-display text-2xl font-bold text-[#141923]"></h3>
+          <p id="modal-org" class="text-sm text-[#5A6270]"></p>
+        </div>
+        <button type="button" onclick="hideCaseModal()" aria-label="Close case study"
+                class="p-2 rounded-lg border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923]">✕</button>
+      </div>
+
+      <div class="mt-6 space-y-5 text-sm">
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270]">Context</h4>
+          <p id="modal-context" class="mt-1.5 text-[#141923]/90 leading-relaxed"></p>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270]">Architecture &amp; Approach</h4>
+          <p id="modal-approach" class="mt-1.5 text-[#141923]/90 leading-relaxed"></p>
+        </div>
+        <div class="rounded-xl bg-[#F8F7F4] border border-[#E5E2DC] p-4">
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#0F6E7A]">Impact Metrics</h4>
+          <p id="modal-impact" class="mt-1 font-medium text-[#141923]"></p>
+        </div>
+        <div>
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#5A6270] mb-2">Tools &amp; Stack</h4>
+          <div id="modal-tools" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recruiter Test Challenge Modal (+ Add Your Own Project) -->
+  <div id="add-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-[#141923]/50 backdrop-blur-xs p-4" onclick="closeAddModal(event)">
+    <div class="bg-white border border-[#E5E2DC] rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-7 shadow-drawer" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-display text-xl font-bold text-[#141923]">Assign a Recruiter Evaluation Project</h3>
+        <button type="button" onclick="hideAddModal()" aria-label="Close form" class="p-2 rounded-lg border border-[#E5E2DC] text-[#5A6270]">✕</button>
+      </div>
+      <div class="mb-4 rounded-xl bg-[#F8F7F4] border border-[#E5E2DC] p-3.5 text-xs text-[#5A6270] space-y-1.5 leading-relaxed">
+        <p><strong class="text-[#141923]">Evaluation &amp; Paid Scope:</strong> Open to any project format or domain recruiter assessments or compensated assignments. Paid work begins only after advance payment is received.</p>
+        <p><strong class="text-[#141923]">Pricing &amp; Contact:</strong> Fees are scoped per assignment. For full details, contact via WhatsApp at <a href="https://wa.me/917048919940" target="_blank" rel="noopener noreferrer" class="text-[#0F6E7A] font-medium underline">7048919940</a> or email <a href="mailto:rs8775738@gmail.com" class="text-[#0F6E7A] font-medium underline">rs8775738@gmail.com</a>.</p>
+      </div>
+      <form id="add-project-form" onsubmit="handleAddProject(event)" class="space-y-3.5 text-sm">
+        <div>
+          <label class="block text-xs font-medium text-[#5A6270] mb-1">Assignment Type &amp; Title *</label>
+          <input required name="title" type="text" placeholder="e.g., Paid Evaluation Case or Role Assessment" class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-[#5A6270] mb-1">Assignee Name &amp; Company *</label>
+            <input required name="org" type="text" placeholder="e.g., Jane Doe · Acme Corp" class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-[#5A6270] mb-1">Assignee Contact (Email / Phone) *</label>
+            <input required name="contact" type="text" placeholder="e.g., jane@acme.com or +45..." class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-[#5A6270] mb-1">Project Brief, Problem Solved &amp; Required Tools *</label>
+          <textarea required name="context" rows="3" placeholder="Outline what this assignment solves, deliverables, and any mandatory tools." class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-[#5A6270] mb-1">Timeline &amp; Milestones *</label>
+          <input required name="impact" type="text" placeholder="e.g., 5 business days · draft + final review" class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-[#5A6270] mb-1">Evaluation Criteria / Notes</label>
+          <textarea name="approach" rows="2" placeholder="Optional notes on accuracy, formatting, or review expectations." class="w-full rounded-xl border border-[#E5E2DC] bg-[#F8F7F4] px-3.5 py-2"></textarea>
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" onclick="hideAddModal()" class="px-4 py-2 rounded-xl border border-[#E5E2DC] text-xs font-medium">Cancel</button>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-[#0F6E7A] text-white text-xs font-medium hover:bg-[#0A4F58]">Save to Browser</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WORK_HIGHLIGHTS = {
+      bi: {
+        category: 'Business Intelligence & Reporting',
+        title: 'Newsletter Performance Analytics',
+        subtitle: 'Power BI dashboard development and campaign reporting',
+        did: 'Built and used Power BI reporting views to analyse newsletter campaign performance. The dashboard brings together delivery volume, views, clicks, open rate and click-through rate, with campaign and month filters to compare performance.',
+        change: 'Campaign performance could be reviewed in one place instead of relying on disconnected figures. The reporting view made it easier to compare campaigns, inspect engagement patterns and identify where follow-up analysis may be useful.',
+        evidence: 'The supplied dashboard screenshot shows 7 million emails sent, around 2 million views, 112 thousand clicks and a 30.43% average open rate. These are dashboard figures from the displayed reporting period, not a claim that my work caused those outcomes.',
+        tools: ['Power BI', 'Dashboard Reporting', 'Campaign Analytics', 'KPI Monitoring']
+      },
+      finance: {
+        category: 'Finance & Financial Data Operations',
+        title: 'Company Financial Performance Tracker',
+        subtitle: 'Excel-based quarterly financial data organisation and analysis',
+        did: 'Created a structured Excel tracker covering five companies, with quarterly revenue and profit inputs, year-on-year and quarter-on-quarter comparisons, margin analysis, trend views and verification notes. The workbook also separates bank-specific measures where standard revenue and margin comparisons do not apply.',
+        change: 'Financial information from multiple periods is organised in a consistent format, making company-to-company and quarter-to-quarter review easier. Verification notes help distinguish sourced figures, derived calculations and items that still require confirmation against official filings.',
+        evidence: 'The supplied workbook contains five company records in its summary sample and separate sheets for quarterly data, trend analysis, a bank view, verification notes and coverage tracking. It is a work sample; figures are labelled for verification against official filings.',
+        tools: ['Microsoft Excel', 'Financial Data Validation', 'Quarterly Analysis', 'Trend Analysis']
+      },
+      automation: {
+        category: 'Workflow & AI Automation',
+        title: 'Editorial Workflow Automation',
+        subtitle: 'Two AI-assisted publishing and tracking workflows',
+        did: 'Developed a PDF-to-Web Story workflow using a Claude AI Skill, and created the Article Tracker to organise article records and support date and publication-link verification.',
+        change: 'Repeated editorial preparation and tracking steps are brought into more structured workflows. The approach supports consistent checks, clearer status visibility and easier follow-up on items that need verification, while keeping unverified information separate rather than guessing.',
+        evidence: 'The two work examples are the PDF-to-Web Story Automation (Claude AI Skill) and the Article Tracker: https://rishabh-singh-bi.github.io/article-tracker/.',
+        tools: ['Claude AI Skills', 'Workflow Design', 'Article Tracking', 'Verification Checks']
+      },
+      publishing: {
+        category: 'Editorial & Publishing Operations',
+        title: 'Editorial & Publishing Operations',
+        subtitle: 'Quarterly results updates and newsletter production',
+        did: 'Worked on quarterly result updates by retrieving BSE/NSE filings, using Claude AI to support synthesis, and preparing material for stock publishing. Also supported the creation and scheduling of Insight, Fundline, Stock Insight and Editor’s Note newsletters, including analytics review and bounce quality checks.',
+        change: 'Source retrieval, synthesis, publishing preparation and newsletter scheduling follow a more organised process. Analytics and bounce QA provide an additional review step before and after distribution, helping surface delivery or engagement issues for follow-up.',
+        evidence: 'This card describes two workstreams: quarterly-results research and publishing, and newsletter production, scheduling and quality assurance. No unverified time-saving or performance percentage is claimed.',
+        tools: ['BSE/NSE Filings', 'Claude AI', 'Newsletter Scheduling', 'Campaign Analytics', 'Bounce QA']
+      }
+    };
+
+    function openWorkCard(id) {
+      const item = WORK_HIGHLIGHTS[id];
+      if (!item) return;
+      document.getElementById('work-card-category').textContent = item.category;
+      document.getElementById('work-card-title').textContent = item.title;
+      document.getElementById('work-card-subtitle').textContent = item.subtitle;
+      document.getElementById('work-card-did').textContent = item.did;
+      document.getElementById('work-card-change').textContent = item.change;
+      document.getElementById('work-card-evidence').textContent = item.evidence;
+      document.getElementById('work-card-tools').innerHTML = item.tools.map(tool =>
+        `<span class="px-3 py-1 rounded-full bg-[#F8F7F4] border border-[#E5E2DC] text-xs font-medium text-[#141923]">${escapeHtml(tool)}</span>`
+      ).join('');
+      const modal = document.getElementById('work-card-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function hideWorkCard() {
+      const modal = document.getElementById('work-card-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeWorkCard(event) {
+      if (event.target.id === 'work-card-modal') hideWorkCard();
+    }
+
+    const STORAGE_KEY = 'rsc_portfolio_projects_v2';
+
+    const DEFAULT_PROJECTS = [
+      {
+        id: 'sales-performance-powerbi',
+        title: 'Sales & Performance Dashboard',
+        org: 'Self Made',
+        category: 'BI',
+        includeInAll: true,
+        summary: 'Power BI suite covering revenue, profit, regional KPIs, and campaign CTR with automated weekly reporting workflows.',
+        context: 'Weekly commercial reviews required reconciling revenue, margin, regional sales, and marketing KPIs under tight deadlines.',
+        approach: 'Engineered DAX measures and Power Query transformations to standardize KPI definitions and automate recurring weekly reporting packs.',
+        impact: '~4–5 hrs/week manual reporting effort saved',
+        tools: ['Power BI', 'DAX', 'Power Query', 'KPI Reporting'],
+        isCustom: false
+      },
+      {
+        id: 'ai-editorial-workflow',
+        title: 'AI-Assisted Editorial Publishing Project',
+        org: 'Self Made',
+        category: 'AI',
+        includeInAll: true,
+        summary: 'Claude Projects & custom Skills pipeline automating copy editing, SEO checks, story classification, link verification, and Word output.',
+        context: 'Turning raw article drafts into publication-ready documents involved repetitive formatting, SEO checks, and manual internal-link verification.',
+        approach: 'Configured Claude Projects and custom Skills with centralized editorial rules, automated classification, verified clickable links, and structured Word document generation.',
+        impact: 'Higher editorial consistency & fewer repetitive prep steps',
+        tools: ['Claude Projects', 'Custom Skills', 'SEO QA', 'Word Automation'],
+        isCustom: false
+      },
+      {
+        id: 'personalized-html-email-templates',
+        title: 'Automated Generation of Personalized HTML Email Templates',
+        org: 'Self Made',
+        category: 'Automated',
+        includeInAll: true,
+        summary: 'Data-driven Google Sheets + HTML/CSS mapping system generating 60+ personalized campaign templates with 100% accuracy.',
+        context: 'Manual HTML coding for 60+ unique email templates slowed campaign execution and introduced variation errors.',
+        approach: 'Built centralized Google Sheets template variations, base HTML/CSS layouts, and dynamic placeholder mapping.',
+        impact: '60+ personalized HTML templates with 100% accuracy',
+        tools: ['HTML', 'CSS', 'Google Sheets', 'Template Mapping'],
+        isCustom: false
+      },
+      {
+        id: 'PDF-to-web-claude-skill',
+        title: 'PDF-to-Web Story Automation (Claude AI Skill)',
+        org: 'Self Made',
+        category: 'Automated',
+        includeInAll: true,
+        summary: 'Reusable Claude skill converting selected Mutual Fund Insight PDF stories into upload-ready Google Docs with SEO and link checks.',
+        context: 'Copying stories from magazine PDFs and drafting SEO metadata/slugs manually was repetitive and error-prone.',
+        approach: 'Packaged house doc rules, section guidelines, and helper scripts into a Claude skill that outputs structured Google Docs and flags print errors.',
+        impact: 'Tested on December 2026 issue · verified links & SEO blocks',
+        tools: ['Claude AI Skill', 'Helper Scripts', 'SEO QA', 'Google Docs'],
+        isCustom: false
+      },
+      {
+        id: 'article-tracker',
+        title: 'Article Tracker',
+        org: 'Self Made',
+        category: 'Critical',
+        includeInAll: true,
+        summary: 'Automated article-tracking and verification system covering 123 publications across 8 channels with daily audits and reliability checks.',
+        context: 'Manual lookups across channels created blind spots in verifying published articles and post-write reliability.',
+        approach: 'Combined Google Drive, mail, and MCP with automated daily audits and post-write verification checks.',
+        impact: '123 publications across 8 channels verified daily',
+        tools: ['Google Drive', 'Mail', 'MCP', 'Daily Audits'],
+        isCustom: false
+      }
+    ];
+
+    let projects = [];
+    let activeFilter = 'All';
+
+    function loadState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        projects = Array.isArray(saved) && saved.length ? saved : [...DEFAULT_PROJECTS];
+      } catch (err) {
+        projects = [...DEFAULT_PROJECTS];
+      }
+    }
+
+    function saveProjects() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(projects));
+      } catch (err) {}
+    }
+
+    function setFilter(category) {
+      activeFilter = category;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const isActive = btn.dataset.filter === category;
+        btn.className = isActive
+          ? 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-[#141923] text-white transition-colors'
+          : 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-[#E5E2DC] text-[#5A6270] hover:text-[#141923] transition-colors';
+      });
+      renderProjects();
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = activeFilter === 'All'
+        ? projects
+        : projects.filter(p => p.category === activeFilter);
+
+      grid.innerHTML = filtered.map(p => `
+        <article onclick="openCaseModal('${p.id}')"
+                 class="print-break cursor-pointer group rounded-2xl bg-white border border-[#E5E2DC] p-6 shadow-editorial hover:border-[#0F6E7A] transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-[#0F6E7A]/10 text-[#0F6E7A]">${escapeHtml(p.category)}</span>
+              <span class="text-xs text-[#5A6270]">${escapeHtml(p.org)}</span>
+            </div>
+            <h3 class="font-display text-lg font-semibold text-[#141923] group-hover:text-[#0F6E7A] transition-colors">${escapeHtml(p.title)}</h3>
+            <p class="mt-2 text-sm text-[#5A6270] leading-relaxed">${escapeHtml(p.summary)}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-[#E5E2DC]/70">
+            <div class="text-xs font-semibold text-[#141923] mb-2.5">${escapeHtml(p.impact)}</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${(p.tools || []).slice(0, 3).map(t => `<span class="px-2 py-0.5 rounded-md bg-[#F8F7F4] border border-[#E5E2DC] text-[11px] text-[#5A6270]">${escapeHtml(t)}</span>`).join('')}
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openCaseModal(id) {
+      const p = projects.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById('modal-category').textContent = p.category;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-org').textContent = p.org;
+      document.getElementById('modal-context').textContent = p.context;
+      document.getElementById('modal-approach').textContent = p.approach;
+      document.getElementById('modal-impact').textContent = p.impact;
+      document.getElementById('modal-tools').innerHTML = (p.tools || [])
+        .map(t => `<span class="px-3 py-1 rounded-full bg-[#F8F7F4] border border-[#E5E2DC] text-xs font-medium text-[#141923]">${escapeHtml(t)}</span>`)
+        .join('');
+
+      const modal = document.getElementById('case-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function hideCaseModal() {
+      const modal = document.getElementById('case-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeCaseModal(e) {
+      if (e.target.id === 'case-modal') hideCaseModal();
+    }
+
+    function openAddProjectModal() {
+      const modal = document.getElementById('add-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function hideAddModal() {
+      const modal = document.getElementById('add-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeAddModal(e) {
+      if (e.target.id === 'add-modal') hideAddModal();
+    }
+
+    function handleAddProject(e) {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const contact = String(fd.get('contact') || '').trim();
+      const context = String(fd.get('context') || '').trim();
+      const approachRaw = String(fd.get('approach') || '').trim();
+      const approach = [
+        contact ? `Assignee Contact: ${contact}` : '',
+        approachRaw,
+        'Paid scope requires advance payment prior to kickoff. Pricing is scoped per project via WhatsApp (7048919940) or email (rs8775738@gmail.com).'
+      ].filter(Boolean).join(' · ');
+
+      const newProject = {
+        id: 'test-' + Date.now(),
+        title: String(fd.get('title') || '').trim(),
+        org: String(fd.get('org') || '').trim(),
+        category: 'Evaluation',
+        summary: context,
+        context,
+        approach,
+        impact: `Timeline: ${String(fd.get('impact') || '').trim()}`,
+        tools: ['Open Scope', 'Advance Required for Paid'],
+        isCustom: true
+      };
+
+      projects.unshift(newProject);
+      saveProjects();
+      renderProjects();
+      e.target.reset();
+      hideAddModal();
+      showToast('Test challenge saved to browser');
+    }
+
+    function sharePortfolioLink() {
+      copyText(window.location.href, 'Portfolio link copied');
+    }
+
+    function copyText(text, message) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch (err) {}
+      showToast(message || 'Copied to clipboard');
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('translate-y-16', 'opacity-0', 'pointer-events-none');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-16', 'opacity-0', 'pointer-events-none');
+      }, 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        hideCaseModal();
+        hideAddModal();
+      }
+    });
+
+    loadState();
+    renderProjects();
+  </script>
+</body>
+</html>
